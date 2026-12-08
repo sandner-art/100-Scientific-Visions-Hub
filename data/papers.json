@@ -160,7 +160,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 31,
+      "age": 32,
       "totalCommits3Months": 1,
       "createdAt": "2026-11-06T10:47:23Z",
       "totalLifetimeCommits": 1
@@ -328,7 +328,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 560,
+      "age": 561,
       "totalCommits3Months": 0,
       "createdAt": "2025-05-25T21:33:59Z",
       "totalLifetimeCommits": 7
@@ -394,7 +394,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 548,
+      "age": 549,
       "totalCommits3Months": 0,
       "createdAt": "2025-06-06T20:54:27Z",
       "totalLifetimeCommits": 38
@@ -459,7 +459,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 548,
+      "age": 549,
       "totalCommits3Months": 0,
       "createdAt": "2025-06-06T20:54:27Z",
       "totalLifetimeCommits": 38
@@ -522,7 +522,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 560,
+      "age": 561,
       "totalCommits3Months": 0,
       "createdAt": "2025-05-25T20:09:53Z",
       "totalLifetimeCommits": 21
@@ -574,7 +574,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 620,
+      "age": 621,
       "totalCommits3Months": 0,
       "createdAt": "2025-03-27T16:08:54Z",
       "totalLifetimeCommits": 52
@@ -630,7 +630,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 620,
+      "age": 621,
       "totalCommits3Months": 0,
       "createdAt": "2025-03-27T16:08:54Z",
       "totalLifetimeCommits": 52
@@ -682,7 +682,7 @@
     },
     "commitsLastWeek": 0,
     "historical": {
-      "age": 620,
+      "age": 621,
       "totalCommits3Months": 0,
       "createdAt": "2025-03-27T16:08:54Z",
       "totalLifetimeCommits": 52
@@ -743,12 +743,12 @@
       "publishedLink": null,
       "total": 12
     },
-    "commitsLastWeek": 4,
+    "commitsLastWeek": 5,
     "historical": {
-      "age": 528,
-      "totalCommits3Months": 4,
+      "age": 529,
+      "totalCommits3Months": 5,
       "createdAt": "2025-06-27T16:44:23Z",
-      "totalLifetimeCommits": 94
+      "totalLifetimeCommits": 95
     },
     "preprintLink": null,
     "publishedLink": null,
@@ -806,12 +806,12 @@
       "publishedLink": null,
       "total": 12
     },
-    "commitsLastWeek": 4,
+    "commitsLastWeek": 5,
     "historical": {
-      "age": 528,
-      "totalCommits3Months": 4,
+      "age": 529,
+      "totalCommits3Months": 5,
       "createdAt": "2025-06-27T16:44:23Z",
-      "totalLifetimeCommits": 94
+      "totalLifetimeCommits": 95
     },
     "preprintLink": null,
     "publishedLink": null,
@@ -870,12 +870,12 @@
       "publishedLink": null,
       "total": 12
     },
-    "commitsLastWeek": 4,
+    "commitsLastWeek": 5,
     "historical": {
-      "age": 528,
-      "totalCommits3Months": 4,
+      "age": 529,
+      "totalCommits3Months": 5,
       "createdAt": "2025-06-27T16:44:23Z",
-      "totalLifetimeCommits": 94
+      "totalLifetimeCommits": 95
     },
     "preprintLink": null,
     "publishedLink": null,
@@ -934,12 +934,12 @@
       "publishedLink": null,
       "total": 12
     },
-    "commitsLastWeek": 4,
+    "commitsLastWeek": 5,
     "historical": {
-      "age": 528,
-      "totalCommits3Months": 4,
+      "age": 529,
+      "totalCommits3Months": 5,
       "createdAt": "2025-06-27T16:44:23Z",
-      "totalLifetimeCommits": 94
+      "totalLifetimeCommits": 95
     },
     "preprintLink": null,
     "publishedLink": null,
