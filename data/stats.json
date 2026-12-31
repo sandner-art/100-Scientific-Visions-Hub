@@ -12,14 +12,8 @@
     "High": 6,
     "Low": 5
   },
-  "recentActivity": [
-    {
-      "repo": "sandner-art/VST-Eigensound-Lite",
-      "commits": 1,
-      "lastCommit": "data: automatic update"
-    }
-  ],
-  "weeklyCommits": 1,
+  "recentActivity": [],
+  "weeklyCommits": 0,
   "totalLifetimeCommits": 237,
   "byArea": {
     "Philosophy of Science": 5,
@@ -53,7 +47,7 @@
   },
   "published": 1,
   "averageProgress": 48,
-  "generatedAt": "2026-12-30T13:47:01.502Z",
+  "generatedAt": "2026-12-31T13:59:21.709Z",
   "failedRepos": 0,
   "staleItems": 0,
   "privateMode": "mask"
